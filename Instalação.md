@@ -2,7 +2,7 @@
 
 ## Requisitos
 
-- Python **3.9 ou mais novo**. O CI roda com Python 3.14.
+- Python **3.10 ou mais novo**. A biblioteca não importa no 3.9, apesar de o `setup.py` da 0.7.7 declarar `>=3.9`; a correção está no [PR #36](https://github.com/zunedrones/tello_zune/pull/36).
 - `opencv-python` e `numpy`, instalados automaticamente pelo `pip`.
 - Um computador com Wi-Fi e um DJI Tello. Os comandos usados são os do SDK do Tello, que também funcionam no Tello EDU.
 
